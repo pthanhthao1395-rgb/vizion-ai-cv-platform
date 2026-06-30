@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Legacy mapping support if needed */
+  --color-brand-red: #E8293A;
+  --color-brand-coral: #FF3B4D;
+  --color-brand-blush: #FFF0F1;
+  --color-brand-dark: #1F2937;
+  --color-brand-gray: #4B5563;
+  --color-brand-light: #FFFBFA;
+  --color-brand-border: #F0E7E5;
+
+  /* Vizion Warm Palette */
+  --color-viz-bg: #FFF8F6;
+  --color-viz-canvas: #FFFBFA;
+  --color-viz-card: #FFFFFF;
+  --color-viz-sidebar: #FCF7F5;
+  --color-viz-divider: #F7F1EF;
+
+  /* Accent Colors */
+  --color-viz-coral: #FF3B4D;
+  --color-viz-red: #E8293A;
+  --color-viz-alert-bg: #FFF0F1;
+  --color-viz-red-border: #FF6B78;
+
+  /* Typography Colors */
+  --color-viz-heading: #1F2937;
+  --color-viz-body: #4B5563;
+  --color-viz-muted: #6B7280;
+  --color-viz-caption: #9CA3AF;
+
+  /* Status Colors */
+  --color-viz-critical: #FF3B4D;
+  --color-viz-high: #F59E0B;
+  --color-viz-watch: #38BDF8;
+  --color-viz-normal: #22C55E;
+  --color-viz-neutral: #94A3B8;
+
+  /* Status Background Tints */
+  --color-viz-critical-bg: #FFF0F1;
+  --color-viz-high-bg: #FFF7E6;
+  --color-viz-watch-bg: #EAF8FF;
+  --color-viz-normal-bg: #ECFDF5;
+  --color-viz-neutral-bg: #F1F5F9;
+
+  /* Borders & Shadows */
+  --color-viz-border-default: #E5E7EB;
+  --color-viz-border-warm: #F0E7E5;
+  --color-viz-border-active: #FF6B78;
+
+  --shadow-viz-card: 0 8px 24px rgba(31, 41, 55, 0.06);
+  --shadow-viz-strong: 0 12px 32px rgba(31, 41, 55, 0.08);
+}
+
+@keyframes scan {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(440px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(2px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-scan {
+  animation: scan 4s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+

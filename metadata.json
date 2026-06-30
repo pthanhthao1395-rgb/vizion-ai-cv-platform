@@ -1,0 +1,6 @@
+{
+  "name": "Vizion AI CV Platform",
+  "description": "Premium client-ready interactive enterprise demo of the Vizion Computer Vision Platform, showcasing safety, compliance, operations, and alert workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
